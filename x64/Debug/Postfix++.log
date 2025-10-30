@@ -1,0 +1,42 @@
+﻿  PostfixMain.cpp
+C:\Users\user\Documents\Computer Science\ADS-ii\Midterm\Postfix++\Postfix++\PostfixMain.cpp(84,5): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\user\Documents\Computer Science\ADS-ii\Midterm\Postfix++\Postfix++\PostfixMain.cpp(113,5): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\user\Documents\Computer Science\ADS-ii\Midterm\Postfix++\Postfix++\PostfixMain.cpp(160,5): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\user\Documents\Computer Science\ADS-ii\Midterm\Postfix++\Postfix++\PostfixMain.cpp(345,5): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\user\Documents\Computer Science\ADS-ii\Midterm\Postfix++\Postfix++\PostfixMain.cpp(354,60): warning C4244: 'argument': conversion from 'int' to '_Ty', possible loss of data
+          with
+          [
+              _Ty=float
+          ]
+C:\Users\user\Documents\Computer Science\ADS-ii\Midterm\Postfix++\Postfix++\PostfixMain.cpp(369,52): warning C4244: 'argument': conversion from 'int' to '_Ty', possible loss of data
+          with
+          [
+              _Ty=float
+          ]
+C:\Users\user\Documents\Computer Science\ADS-ii\Midterm\Postfix++\Postfix++\PostfixMain.cpp(391,5): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\user\Documents\Computer Science\ADS-ii\Midterm\Postfix++\Postfix++\PostfixMain.cpp(400,64): warning C4244: 'argument': conversion from '_Ty' to '_Ty', possible loss of data
+          with
+          [
+              _Ty=int
+          ]
+          and
+          [
+              _Ty=float
+          ]
+C:\Users\user\Documents\Computer Science\ADS-ii\Midterm\Postfix++\Postfix++\PostfixMain.cpp(420,5): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\user\Documents\Computer Science\ADS-ii\Midterm\Postfix++\Postfix++\PostfixMain.cpp(502,29): warning C4244: 'initializing': conversion from '_Ty' to 'int', possible loss of data
+          with
+          [
+              _Ty=float
+          ]
+C:\Users\user\Documents\Computer Science\ADS-ii\Midterm\Postfix++\Postfix++\PostfixMain.cpp(503,29): warning C4244: 'initializing': conversion from '_Ty' to 'int', possible loss of data
+          with
+          [
+              _Ty=float
+          ]
+C:\Users\user\Documents\Computer Science\ADS-ii\Midterm\Postfix++\Postfix++\PostfixMain.cpp(504,43): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\user\Documents\Computer Science\ADS-ii\Midterm\Postfix++\Postfix++\PostfixMain.cpp(584,49): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  SymbolTable.cpp
+  main.cpp
+  Generating Code...
+  Postfix++.vcxproj -> C:\Users\user\Documents\Computer Science\ADS-ii\Midterm\Postfix++\x64\Debug\Postfix++.exe
