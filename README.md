@@ -1,6 +1,6 @@
 # Summary
 
-This is a postfix calculator app which uses backend C++ to create the calculations in postfix in the terminal. It was originally created in 
+This is a postfix calculator app which uses backend C++ to create the calculations in postfix in the terminal.
 
 
 ## Video Link Below:
